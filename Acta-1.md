@@ -1,8 +1,8 @@
-*Acta reunión 1 *
+*Acta reunión 1*
 
 Fecha: 02/02/2017
 
-Personas presentes:
+Miembros presentes:
 - Roberto Álvarez Menéndez
 - Pelayo Álvarez García
 - Alberto Cortina Eduarte
