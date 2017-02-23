@@ -1,4 +1,4 @@
-**Acta reunión 1 **
+*Acta reunión 1 *
 
 Fecha: 02/02/2017
 
