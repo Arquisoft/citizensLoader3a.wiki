@@ -1,3 +1,11 @@
-Acta reunión 2
+*Acta reunión 2*
 
-23/02/2017
+Fecha: 23/02/2017
+
+Miembros presentes:
+   * Pelayo Álvarez García
+   * Alberto Cortina Eduarte
+   * Víctor Manuel Chávez García
+
+Puntos tratados:
+  *
