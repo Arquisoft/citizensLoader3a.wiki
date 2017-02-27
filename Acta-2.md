@@ -5,7 +5,7 @@ Fecha: 23/02/2017
 Miembros presentes:
 - Pelayo Álvarez García
 - Alberto Cortina Eduarte
-- Víctor Manuel Chávez García
+- Víctor Manuel Cháves García
 
 Puntos tratados:
 - Abandono de integrante del grupo (Roberto)
