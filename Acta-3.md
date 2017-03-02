@@ -7,4 +7,4 @@ Miembros presentes:
 - Alberto Cortina Eduarte
 
 Puntos tratados:
-- Comienzo elaboración segundo entregable (fechade entrega 09/03/2017)
+- Comienzo elaboración segundo entregable (fecha de entrega 09/03/2017)
