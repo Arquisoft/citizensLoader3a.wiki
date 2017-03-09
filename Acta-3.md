@@ -7,4 +7,5 @@ Miembros presentes:
 - Alberto Cortina Eduarte
 
 Puntos tratados:
+- Abandono de integrante del grupo (Víctor)
 - Comienzo elaboración segundo entregable (fecha de entrega 09/03/2017)
